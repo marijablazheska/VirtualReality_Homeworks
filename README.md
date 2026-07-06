@@ -1,0 +1,14 @@
+﻿# VR Laboratory - Homework 1, Topic 2
+
+Open this folder in Unity Hub as an existing project.
+
+Main scene:
+Assets/Scenes/LaboratoryScene.unity
+
+Press Play to generate the laboratory scene. The scene contains a laboratory table, test tubes, a beaker, a flask, pipette, tweezers, and colored substances/material samples.
+
+Recommended Unity setup:
+- Unity 2022.3 LTS or newer
+- XR Plugin Management
+- OpenXR Plugin
+- XR Interaction Toolkit, if later homework tasks need interaction

@@ -1,0 +1,1 @@
+D:\Users\User\Desktop\UnityProjects\Homework1_Tema2_Substances\Izvoren_kod\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\build\intermediates\cxx\RelWithDebInfo\z36201i4\obj\arm64-v8a
