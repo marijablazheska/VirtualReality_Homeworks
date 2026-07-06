@@ -1,7 +1,5 @@
 ﻿# VR Laboratory - Homework 1, Topic 2
 
-Open this folder in Unity Hub as an existing project.
-
 Main scene:
 Assets/Scenes/LaboratoryScene.unity
 
@@ -12,3 +10,5 @@ Recommended Unity setup:
 - XR Plugin Management
 - OpenXR Plugin
 - XR Interaction Toolkit, if later homework tasks need interaction
+
+Additional explanation for what is done is under the folder Obrazlozhenie
